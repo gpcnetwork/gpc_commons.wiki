@@ -4,3 +4,12 @@ The Greater Plains Collaborative (GPC) is a network of 13 leading medical center
 
 Website: https://gpcnetwork.org/
 
+## GPC GitHub Resources
+
+### Public Wiki Pages: https://github.com/gpcnetwork/gpc_commons/wiki
+
+### Discussion Board
+
+### GPC Phase 3 Project Management Board
+
+### General Issue Submission
