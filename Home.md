@@ -6,7 +6,8 @@ Website: https://gpcnetwork.org/
 
 ## GPC GitHub Resources
 
-### Public Wiki Pages: https://github.com/gpcnetwork/gpc_commons/wiki
+### Public Wiki Pages
+https://github.com/gpcnetwork/gpc_commons/wiki
 
 ### Discussion Board
 
