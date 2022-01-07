@@ -12,5 +12,4 @@ https://github.com/orgs/gpcnetwork/projects/1/
 * KUMC: https://github.com/orgs/gpcnetwork/projects/1/views/11
 
 # Projects
-* GROUSE: https://github.com/orgs/gpcnetwork/projects/1/views/6
-* https://github.com/orgs/gpcnetwork/projects/1/views/22
+* GROUSE: https://github.com/orgs/gpcnetwork/projects/1/views/22
