@@ -1,7 +1,7 @@
-# Public Wiki Pages
+## Public Wiki Pages
 
-# Discussion Board
+## Discussion Board
 
-# GPC Phase 3 Project Management Board
+## GPC Phase 3 Project Management Board
 
-# General Issue Submission
+## General Issue Submission
