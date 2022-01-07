@@ -16,4 +16,4 @@ https://github.com/gpcnetwork/gpc/discussions
 https://github.com/gpcnetwork/gpc/issues
 
 ### GPC Phase 3 Project Management Board
-https://github.com/orgs/gpcnetwork/projects/1/
+https://github.com/gpcnetwork/gpc_commons/wiki/GPCPhase3-Project-Board
