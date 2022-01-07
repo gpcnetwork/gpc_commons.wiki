@@ -10,7 +10,10 @@ Website: https://gpcnetwork.org/
 https://github.com/gpcnetwork/gpc_commons/wiki
 
 ### Discussion Board
-
-### GPC Phase 3 Project Management Board
+https://github.com/gpcnetwork/gpc/discussions
 
 ### General Issue Submission
+https://github.com/gpcnetwork/gpc/issues
+
+### GPC Phase 3 Project Management Board
+https://github.com/orgs/gpcnetwork/projects/1/
