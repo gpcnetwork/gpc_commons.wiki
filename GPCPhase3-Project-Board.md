@@ -1,5 +1,5 @@
 # Project Board
-https://github.com/orgs/gpcnetwork/projects/1/
+* Master Board: https://github.com/orgs/gpcnetwork/projects/1/views/1
 
 # GPC Central
 * Status Board: https://github.com/orgs/gpcnetwork/projects/1/views/25
