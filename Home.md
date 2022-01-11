@@ -19,3 +19,4 @@ https://github.com/gpcnetwork/gpc/issues
 https://github.com/gpcnetwork/gpc_commons/wiki/GPCPhase3-Project-Board
 
 ## GPC REDCap Resources
+https://github.com/gpcnetwork/gpc_commons/wiki/GPC-REDCap-Resources
