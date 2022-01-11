@@ -17,3 +17,5 @@ https://github.com/gpcnetwork/gpc/issues
 
 ### GPC Phase 3 Project Management Board
 https://github.com/gpcnetwork/gpc_commons/wiki/GPCPhase3-Project-Board
+
+## GPC REDCap Resources
