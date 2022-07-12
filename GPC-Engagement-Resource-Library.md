@@ -37,3 +37,7 @@
 [Gender Equity in Surgery Is Much More Than Numbers.pdf](https://github.com/gpcnetwork/gpc_commons/files/9087345/Gender.Equity.in.Surgery.Is.Much.More.Than.Numbers.pdf)
 
 [Certified Stroke Care Access May Be Reduced for Black Americans](https://www.medpagetoday.com/neurology/strokes/99462?xid=nl_mpt_Neurology_update_2022-06-28&eun=g1570836d0r&utm_source=Sailthru&utm_medium=email&utm_campaign=Automated%20Specialty%20Update%20Neurology%20BiWeekly%20TUESDAY%202022-06-28&utm_term=NL_Spec_Neurology_Update_Active)
+
+[Chilling Details About The Father Of Gynecology](https://www.msn.com/en-us/health/wellness/chilling-details-about-the-father-of-gynecology/ar-AAZsuut?ocid=msedgdhp&pc=U531&cvid=8e664580eedf44a69514953dbd1d9617)
+
+[Facebook is receiving sensitive medical information from hospital websites](https://www.statnews.com/2022/06/16/facebook-meta-pixel-hospitals-data/)
