@@ -65,3 +65,7 @@
 
 What is Patient Research Advocate?
 [PRA Slide from Elkins Pres at IASLC Targ Ther Feb 2022.pptx](https://github.com/gpcnetwork/gpc_commons/files/9353237/PRA.Slide.from.Elkins.Pres.at.IASLC.Targ.Ther.Feb.2022.pptx)
+
+[Millions of black people affected by racial bias in health-care algorithms](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nature.com%2Farticles%2Fd41586-019-03228-6%2F&amp;data=05%7C01%7Cvpknx%40health.missouri.edu%7C5d13c34ffeda4656a6b408da7fac5b51%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637962675479307261%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=5Wb7E22Dsje1Vp8O%2FLSq1uaqbH4v5NuAGvCPT%2Br6%2BUE%3D&amp;reserved=0)
+
+[Is Big Data Biased? To Know, We Need to See the Recipe | Barron's](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.barrons.com%2Farticles%2Fbig-data-big-problems-as-privacy-and-bias-concerns-persist-51610121549&amp;data=05%7C01%7Cvpknx%40health.missouri.edu%7Cd281a27fac9b457be4c908da7fac6353%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637962675611330302%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=S9maHIOAD2CgenphHyPRzaiN5VR3hvyl3V5iUL%2FYRsI%3D&amp;reserved=0)
