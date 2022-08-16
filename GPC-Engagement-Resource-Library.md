@@ -58,3 +58,9 @@
 
 [Racial Disparities Seen in Preemie Lung Disease — Infants of Black mothers face more challenges with bronchopulmonary dysplasia](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fcriticalcare%2Fintensivists%2F99999%3Fxid%3Dnl_mpt_morningbreak2022-08-02%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMorningBreak_080222%26utm_term%3DNL_Gen_Int_Daily_News_Update_active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C17b78d69f4284960473408da7a24abfe%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637956595170364163%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=p451km8pf35ozZZUSuHSltvhnHK%2BLW3NYmKQlBlZ2dw%3D&reserved=0)
 
+[Needed: clearer explanation of why diversity in clinical trials is important](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.statnews.com%2F2022%2F06%2F23%2Fneeded-clearer-explanation-importance-diversity-in-clinical-trials%2F%3Futm_source%3DSTAT%2520Newsletters%26utm_campaign%3D640cd93507-MR_COPY_01%26utm_medium%3Demail%26utm_term%3D0_8cab1d7961-640cd93507-151178553&data=05%7C01%7Cvpknx%40health.missouri.edu%7Cb8259ec41a7247f9565608da7fabf797%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637962673806597801%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=r%2FDolftemhy%2FBcBeuE0vAmWbI6oniDCzZ%2B0AV6bEU9I%3D&reserved=0)
+
+[Using Health Data to Advance Personalized Medicine ](https://www.personalizedmedicinecoalition.org/Userfiles/PMC-Corporate/file/Using_Health_Data_to_Advance_Personalized_Medicine_Challenges_and_a_Path_Forward.pdf?_zs=kQO7d&_zl=bNVx2)
+
+What is Patient Research Advocate?
+PRA Slide from Elkins Pres at IASLC Targ Ther Feb 2022.pptx
