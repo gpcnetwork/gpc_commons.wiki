@@ -62,5 +62,6 @@
 
 [Using Health Data to Advance Personalized Medicine ](https://www.personalizedmedicinecoalition.org/Userfiles/PMC-Corporate/file/Using_Health_Data_to_Advance_Personalized_Medicine_Challenges_and_a_Path_Forward.pdf?_zs=kQO7d&_zl=bNVx2)
 
+
 What is Patient Research Advocate?
-PRA Slide from Elkins Pres at IASLC Targ Ther Feb 2022.pptx
+[PRA Slide from Elkins Pres at IASLC Targ Ther Feb 2022.pptx](https://github.com/gpcnetwork/gpc_commons/files/9353237/PRA.Slide.from.Elkins.Pres.at.IASLC.Targ.Ther.Feb.2022.pptx)
