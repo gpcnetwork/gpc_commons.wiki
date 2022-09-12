@@ -10,6 +10,7 @@
 
 [Social Determinants of Health Measuring What Matters.pdf](https://github.com/gpcnetwork/gpc_commons/files/9087332/Social.Determinants.of.Health.Measuring.What.Matters.pdf)
 
+
 [Three Antidotes to Patient Depersonalization.pdf](https://github.com/gpcnetwork/gpc_commons/files/9087333/Three.Antidotes.to.Patient.Depersonalization.pdf)
 
 [Women Patients of Color Warning About Medical Gaslighting.pdf](https://github.com/gpcnetwork/gpc_commons/files/9087334/Women.Patients.of.Color.Warning.About.Medical.Gaslighting.pdf)
@@ -73,3 +74,5 @@ What is Patient Research Advocate?
 [Increasing Racial Diversity in Breast Cancer Clinical Trials](https://www.healthline.com/health/metastatic-breast-cancer/breast-cancer-clinical-trials-diversity?slot_pos=article_1&utm_source=Sailthru%20Email&utm_medium=Email&utm_campaign=breastcancer&utm_content=2022-08-18&apid=25563886&rvid=4c3d324afc654b25af353b9e1076ec094a88fb2dc2d95395ccfc03e3e69a3df7)
 
 [Can Radical Empathy Fix Our Healthcare System? — We must rethink the fundamentals of how we approach our work](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fopinion%2Fsecond-opinions%2F100320%3Fxid%3Dnl_secondopinion_2022-08-23%26eun%3Dg1570836d0r&amp;data=05%7C01%7Cvpknx%40health.missouri.edu%7Cb3c12909657744187ec608da86c1a751%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637970463533103684%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=5K%2BKV5w5X2eKntaWjIVYGa1nuR6egn7c061IId%2F4U80%3D&amp;reserved=0)
+
+[Prescribing of Newer Diabetes Drugs Not Up to Snuff in Black Patients? — Study among veterans suggests disparities in prescription rates for these type 2 diabetes drugs](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fendocrinology%2Fdiabetes%2F100555%3Fxid%3Dnl_mpt_Endocrinology_update_2022-09-07eun%253Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DAutomated%2520Specialty%2520Update%2520Endocrinology%25202022-09-07%26utm_term%3DNL_Spec_Endocrinology_Update_Active&amp;data=05%7C01%7Cvpknx%40health.missouri.edu%7Cf79b7dd19103486bfb8208da94be5405%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637985842413577560%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=YlIGKThPDfHoYyW3%2BqEON58scMtMSRlp7GzLS4xy80s%3D&amp;reserved=0)
