@@ -79,4 +79,5 @@ What is Patient Research Advocate?
 
 [Forehead Temperature Checks May Miss Fevers in Black Patients — Inaccurate readings could miss cutoffs for triggering notification pathways such as sepsis alerts](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fhospitalbasedmedicine%2Fgeneralhospitalpractice%2F100549%3Fxid%3Dnl_mpt_morningbreak2022-09-07%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMorningBreak_090722%26utm_term%3DNL_Gen_Int_Daily_News_Update_active&amp;data=05%7C01%7Cvpknx%40health.missouri.edu%7C196054f529ff44ffe29208da94be5dbe%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637985842573567435%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=cLNd%2FGtpqB4iqqWJjrt5Gma%2BR48pKj%2BgcCILjidhjCs%3D&amp;reserved=0)
 
-JCO The Rise of the Expert Patient in Cancer - From Backseat Passeger to Co-Navigator - JFDaily 2nd author.pdf
+
+[JCO The Rise of the Expert Patient in Cancer - From Backseat Passeger to Co-Navigator - JFDaily 2nd author.pdf](https://github.com/gpcnetwork/gpc_commons/files/9569967/JCO.The.Rise.of.the.Expert.Patient.in.Cancer.-.From.Backseat.Passeger.to.Co-Navigator.-.JFDaily.2nd.author.pdf)
