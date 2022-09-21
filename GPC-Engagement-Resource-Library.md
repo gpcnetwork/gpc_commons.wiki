@@ -81,3 +81,6 @@ What is Patient Research Advocate?
 
 
 [JCO The Rise of the Expert Patient in Cancer - From Backseat Passeger to Co-Navigator - JFDaily 2nd author.pdf](https://github.com/gpcnetwork/gpc_commons/files/9569967/JCO.The.Rise.of.the.Expert.Patient.in.Cancer.-.From.Backseat.Passeger.to.Co-Navigator.-.JFDaily.2nd.author.pdf)
+
+
+[America is the most dangerous place to give birth in the developed world — it’s only getting worse](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fhealth%2Fother%2Famerica-is-the-most-dangerous-place-to-give-birth-in-the-developed-world-it-s-only-getting-worse%2Far-AA122yw6%3Focid%3Dmsedgntp%26cvid%3Dffc45eceeefd4d05aa30ddf8f6d3f9c4&amp;data=05%7C01%7Cvpknx%40health.missouri.edu%7C36113b2113f848b8cc4208da9bdb7a42%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C637993664194243612%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=jcvZIqaaL8BSKkBfPYsf3%2FxdsOtQhe7OHlRwcZcGBhk%3D&amp;reserved=0)
