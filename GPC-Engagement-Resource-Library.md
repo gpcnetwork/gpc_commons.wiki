@@ -111,3 +111,5 @@ What is Patient Research Advocate?
 
 [ScholleECampionTR_RaceEthnicityNotesvsEHRstructuredJamia2019.pdf](https://github.com/gpcnetwork/gpc_commons/files/9765934/ScholleECampionTR_RaceEthnicityNotesvsEHRstructuredJamia2019.pdf)
 
+[Researchers find toxic particles in lungs, brains, and liver of unborn babies](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medicalnewstoday.com%2Farticles%2Fresearchers-find-toxic-particles-in-lungs-brains-and-liver-of-unborn-babies%3Futm_source%3DSailthru%2520Email%26utm_medium%3DEmail%26utm_campaign%3DMNT%2520Daily%2520News%26utm_content%3D2022-10-12%26apid%3D%26rvid%3D7f4d74ae262a247dc71fbc98237f81d0afab11e3bcb33afeaba2a298b820871e&amp;data=05%7C01%7Cvpknx%40health.missouri.edu%7C3cd66b444fdb4779da5c08daac76485a%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638011921259511051%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=IrfwfysLq2KNm4OUmqRChl0kLAIckumeV0r3sif9UPo%3D&amp;reserved=0)
+
