@@ -356,3 +356,164 @@ What is Patient Research Advocate?
 [A Woman & Her Husband Went To The Doctor With The Same Symptoms, He Got
 Tests While She Was Told 'Welcome To Motherhood'
 ](https://www.msn.com/en-us/health/other/a-woman-her-husband-went-to-then-doctor-with-the-same-symptoms-he-got-tests-while-she-was-told-welcome-to-motherhood/ar-AA17rvFE)
+
+[Using ‘brain stem dead’ women to incubate babies is objectification at its worst](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Flifestyle%2Flifestyle-buzz%2Fusing-brain-stem-dead-women-to-incubate-babies-is-objectification-at-its-worst%2Far-AA17t2mE%3Focid%3Dmsedgntp%26cvid%3D4549568df7724b07911bd890993b5144&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XGGUhb%2FacGuetE%2Fw5O1ew87dDzCn%2FjtVldzYUUytM9g%3D&reserved=0)
+
+[Survey: 1 in 4 doctors struggles with “imposter phenomenon”](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ama-assn.org%2Fpractice-management%2Fphysician-health%2Fsurvey-1-4-doctors-struggles-imposter-phenomenon%23%3A~%3Atext%3DImposter%2520phenomenon%2520was%2520independently%2520associated%2520with%2520burnout%252C%2520professional%2Cworked%2520per%2520week%252C%2520practice%2520setting%2520and%2520self-valuation%2520score&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=n%2FOAFK9G8Dmg4oL0Rj5KHCLvCnhmHqNzzil4cTpRjmg%3D&reserved=0)
+
+[Medicare Advantage Ads in Your Patient Portal? CMS Says They Shouldn't Be There — Patient outraged when portal mixed MA sales pitch with doctors' notes](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fspecial-reports%2Fexclusives%2F103096%3Fxid%3Dnl_mpt_Endocrinology_update_2023-02-14eun%253Dg1570836d0r%3Fxid%253Dnl_mpt_Endocrinology_update_2023-02-14eun%253Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DAutomated%2520Specialty%2520Update%2520Endocrinology%25202023-02-14%26utm_term%3DNL_Spec_Endocrinology_Update_Active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=9LbEs%2Fl4wrodsD7deNP6erbBLm6XMEQepZS1TttzhUA%3D&reserved=0)
+
+[Physicians like me aren't racist, no matter what the government says](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fus%2Fphysicians-like-me-aren-t-racist-no-matter-what-the-government-says%2Far-AA17v7KZ%3Focid%3Dmsedgntp%26cvid%3Dabfe2a73c0eb42cf810e5ec0dfc94526&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=x1YMT%2BjnRLAaRTUWTqK1SBAV%2F6qM%2Fne%2BX476mkMSJj4%3D&reserved=0)
+
+[Kidney Transplant Less Likely in Adults With Developmental Disabilities
+— "Urgent need" for anti-discrimination initiatives to promote
+equitable care, researchers argue](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Ftransplantation%2Fkidneytransplantation%2F103125%3Fxid%3Dnl_mpt_DHE_2023-02-15%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202023-02-15%26utm_term%3DNL_Daily_DHE_dual-gmail-definition&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=ECZU2ls%2BAdFRlsq2L6WtVsQhTB7Mwo0Yml58MK%2FkEAU%3D&reserved=0)
+
+[Association of Long-term Exposure to Air Pollution With Late-Life
+Depression in Older Adults in the US](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjamanetwork.com%2Fjournals%2Fjamanetworkopen%2Ffullarticle%2F2801241&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=FbOvuqdJKQGOK4ruJh2q0vElunatYatQkClfg3KEnps%3D&reserved=0)
+
+[Gaslighting and Dismissal: The Consequences of Invalidating Patients'
+Concerns
+— "Medical narcissism is dangerous," warns Lisa Baron, MD
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fopinion%2Fkevinmd%2F103107%3Fxid%3Dnl_popmed_2023-02-17%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DPopMedicine_021723%26utm_term%3DNL_Gen_Int_PopMedicine_Active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Kz6zJepeEQ%2Fka9KqSI2zSt0o4nmUdIFdYrIu7Nm9u0E%3D&reserved=0)
+
+[Cause for Concern: The Stripping Away of Patients' Rights
+— There's a problematic trend toward binding arbitration agreements
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fopinion%2Fsecond-opinions%2F103160%3Fxid%3Dnl_mpt_DHE_2023-02-19%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202023-02-19%26utm_term%3DNL_Daily_DHE_dual-gmail-definition&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=fQLfhlHgk0glhDHPOqwfXHxVpWwGDoQh%2Fq6ZRRZaBV4%3D&reserved=0)
+
+[Bureaucrats are telling your doctor how to treat pain. And patients
+suffer needlessly.](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fhealth%2Fmedical%2Fbureaucrats-are-telling-your-doctor-how-to-treat-pain-and-patients-suffer-needlessly%2Far-AA17yG5j%3Focid%3Dmsedgntp%26pc%3DW037%26cvid%3D484b202b6a5a46ebb6dfc80a0157e058%26fbclid%3DIwAR1Gv04ORl5aR4HxJ16WfPoBgVVkGc3lWAyFxmyyd4q6s_B5LA8uD-8McP0&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Q0ahth77Tx5DoJghsdtUmObo6dflCKviSV4tflabQIk%3D&reserved=0)
+
+[Medical student goes viral for calling out common racist practices in
+medicine](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fhealth%2Fother%2Fmedical-student-goes-viral-for-calling-out-common-racist-practices-in-medicine%2Far-AA17LHJd%3Focid%3Dmsedgdhp%26pc%3DU531%26cvid%3D019af39973c84d929ef22bbfae4222aa&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=en1%2BWhyPTp75YLo9pxaYiK1uMF1Mn5iteT%2B0M6s9bi0%3D&reserved=0)
+
+[nternal review found ‘falsified data’ in Stanford President’s
+Alzheimer’s research, colleagues allege](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fstanforddaily.com%2F2023%2F02%2F17%2Finternal-review-found-falsified-data-in-stanford-presidents-alzheimers-research-colleagues-allege%2F&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=OgbA2j7PmUTneFfElNl2c5CoZXURvsaGFvfmgnFTXXU%3D&reserved=0)
+
+[Steak Dinners, Sales Reps and Risky Procedures: Inside the Big Business
+of Clogged Arteries](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.propublica.org%2Farticle%2Fmedtronic-medical-device-kickbacks-lawsuit-kansas&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XZGs0zQidjBqAiBYJIzP91477W0o2aLNVq0g8lN61Lw%3D&reserved=0)
+
+[How I’m Using Research To Fight Health Disparities, And How You Can Too
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.aafp.org%2Ffamily-physician%2Fpatient-care%2Fnrn%2Fall-of-us-research-program%2Fall-of-us-researcher-testimonial.html%3Fcid%3DDM83399%26bid%3D232381001&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598770885%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=QBR911QX0OPwNWoylEVcsDWlOrnTDQhD2Niek3UC5%2BQ%3D&reserved=0)
+
+[How one city cut gun violence in half and may become a model around the
+country](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fcrime%2Fhow-one-city-cut-gun-violence-in-half-and-may-become-a-model-around-the-country%2Far-AA17OAvF%3Focid%3Dmsedgntp%26cvid%3D2a959d2bd1c84e5db93c9a1512209a63&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=NNJwROIp25KJwHTdkI7XSORV8qg%2FmgZtCyLbbIEdvxA%3D&reserved=0)
+
+[How one Black family got its 40 acres — and turned them into
+intergenerational success](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fus%2Fhow-one-black-family-got-its-40-acres-and-turned-them-into-intergenerational-success%2Far-AA17Oxyl%3Focid%3Dmsedgntp%26cvid%3D00a32522ea7845bc8e7b9ccf28453566&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=%2FNVahYejSlALteSkXJg4djnRmerBWPFDXRvBQIqaHNI%3D&reserved=0)
+
+[Can the Biases Built Into ChatGPT Be Fixed?
+— Leo Anthony Celi, MD, MPH, outlines solutions to make its use in
+medicine more equitable](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fpublichealthpolicy%2Fequity-in-medicine%2F103164%3Fxid%3Dnl_medpageexclusive_2023-02-23%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMPTExclusives_022323%26utm_term%3DNL_Gen_Int_Medpage_Exclusives_Active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=xKc%2FXnZBC5obe1QmZpuZkfITCEYal4rz47%2FNJRSUr7U%3D&reserved=0)
+
+[Understanding Health Inequity and the Long Chain of Causes
+— "We in healthcare are not the answer, but part of the bigger
+solution," says Brian Williams, MD](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fpublichealthpolicy%2Fequity-in-medicine%2F103239%3Fxid%3Dnl_mpt_DHE_2023-02-23%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202023-02-23%26utm_term%3DNL_Daily_DHE_dual-gmail-definition&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=z7FA3rU65s7sO46S81W59EBJLfaM2BQBbMNJBDhmbu8%3D&reserved=0)
+
+[Presurgical Frailty Assessment Linked to Improved Survival at 1 Year
+— After implementation of frailty alerts, more patients were referred
+for additional evaluation](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fsurgery%2Fgeneralsurgery%2F103214%3Fxid%3Dnl_mpt_AJN_2023-02-24%26eun%3Dg20459898d42r&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=%2F8JoFCHvwMH5NebDVEwZE6QwQUHYx6ouhvxYYo1zIsA%3D&reserved=0)
+
+[Disparities in Maternal Mortality? 'We Know Exactly What to Do,' Says
+Lawmaker
+— Black women are three times more likely to die in childbirth](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fobgyn%2Fgeneralobgyn%2F103248%3Fxid%3Dnl_mpt_morningbreak2023-02-24%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMorningBreak_022423%26utm_term%3DNL_Gen_Int_Daily_News_Update_active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=mYb2pwBdG7Ww7gA%2FgX%2FI9kgbiY%2B4slNHOvjYRaEjM3o%3D&reserved=0)
+
+[Nationwide Study Links Parkinson's Disease to Air Pollution
+— Researchers identify a hot spot in the Mississippi-Ohio River Valley](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fmeetingcoverage%2Faan%2F103245%3Fxid%3Dnl_mpt_morningbreak2023-02-24%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMorningBreak_022423%26utm_term%3DNL_Gen_Int_Daily_News_Update_active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=P2OFVlW4JkSwufMcoAwrO4WttTNeLTXG8tyBJhE3%2FtU%3D&reserved=0)
+
+[Asthma: How air pollutants may increase attacks for children in urban
+areas](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medicalnewstoday.com%2Farticles%2Fnih-study-links-specific-outdoor-air-pollutants-to-asthma-attacks-in-urban-children%3Futm_source%3DSailthru%2520Email%26utm_medium%3DEmail%26utm_campaign%3DMNT%2520Daily%2520News%26utm_content%3D2023-02-25%26apid%3D%26rvid%3D7f4d74ae262a247dc71fbc98237f81d0afab11e3bcb33afeaba2a298b820871e&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=IjVjl5TlZ9rdRKOTebVJZ26Ap8a%2FJP3nyox2iz2q9Hs%3D&reserved=0)
+
+[Health Research Must Be Anchored in Community Narratives
+— It's the way forward to achieve health equity](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fopinion%2Fsecond-opinions%2F103263%3Fxid%3Dnl_mpt_DHE_2023-02-26%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202023-02-26%26utm_term%3DNL_Daily_DHE_dual-gmail-definition&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=r7DhZ8Ce1MM3QmRpHHEdsr5XKxng91ImiV8VVEKHY64%3D&reserved=0)
+
+[Health Researchers Need to Ask Better Questions, FDA Chief Says
+— A more systematic approach must be developed, without stifling
+dissent, says Califf](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fpublichealthpolicy%2Ffdageneral%2F103256%3Fxid%3Dnl_mpt_morningbreak2023-02-27%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMorningBreak_022723%26utm_term%3DNL_Gen_Int_Daily_News_Update_active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=LuYh7F1Cd6j7YQeNC8Veq4JXJK%2BQCaaal8KmSEAwuGk%3D&reserved=0)
+
+[The Death of American Medical Ideology (Public Health)
+— "We need to shrink healthcare in order to build health," says Eric
+Reinhart](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fpublichealthpolicy%2Fhealthpolicy%2F103325%3Fxid%3Dnl_mpt_DHE_2023-03-01%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202023-03-01%26utm_term%3DNL_Daily_DHE_dual-gmail-definition&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=vm9wRhoFj7mLbMWOsJZqLUOnxK9ZiMT21RPba99Al0M%3D&reserved=0)
+
+[Black women ages 20-50 are twice as likely to have high blood pressure
+than White women, says new study
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fhealth%2Fmedical%2Fblack-women-ages-20-50-are-twice-as-likely-to-have-high-blood-pressure-than-white-women-says-new-study%2Far-AA188D7n%3Focid%3Dmsedgntp%26cvid%3D7c9a38ad4e1548beb309fec3d9d4bc5d%26ei%3D204&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=smCwkwg9AUJfIc90e4gY48J9nW%2FiRjy1AB360TIDAcw%3D&reserved=0)
+
+[How Gynecology Was Built On The Pain Of Enslaved Black Girls
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fhealth%2Fmedical%2Fhow-gynecology-was-built-on-the-pain-of-enslaved-black-girls%2Far-AA189zfE%3Focid%3Dmsedgntp%26cvid%3D865734f91ab540079678d15669e43a60%26ei%3D90%26fbclid%3DIwAR19pT4eraxnsyxpzFf9N29_Zfobyd4wyb5H4dRghRoo6DEFP8rljMc31RE%23comments&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=1gXjYGJXJ%2FV1VB9BsrlodCdg2OuTWufrp5%2FtbyoknOM%3D&reserved=0)
+
+[FTC bans BetterHelp from sharing consumer data with advertisers, issues
+$7.8M fine
+It’s the latest enforcement action accusing a digital health company of
+sharing consumer data with advertisers.](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.healthcaredive.com%2Fnews%2Fftc-betterhelp-settlement-health-data-sharing-fine%2F644021%2F%3Futm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DIssue%3A%25202023-03-03%2520Healthcare%2520Dive%2520%255Bissue%3A48509%255D%26utm_term%3DHealthcare%2520Dive&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=3WrNg4l8GyVeNGLnAj1EkaEST7T6l10vqgIsrGfjFZY%3D&reserved=0)
+
+[Black Men 50% More Likely To Die During Surgery Than White Men](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fworld%2Fstudy-finds-dying-after-surgery-overall-is-higher-in-black-men-compared-with-white-men%2Fvi-AA18dc9n%3Focid%3Dmsedgntp%26cvid%3Dfd62b2437c2d4aad8886001aad0cbcda%26ei%3D148&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=nNysOehZvpXR8tD1%2BtCa%2Bn24K87fljQaqZowdvDIa1A%3D&reserved=0)
+
+[Expanding ICD Codes May Aid Rare Disease Patients, Research
+— NCATS explores how best to use diagnostic codes to move field forward](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fspecial-reports%2Ffeatures%2F103354%3Fxid%3Dnl_medpageexclusive_2023-03-06%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMPTExclusives_030623%26utm_term%3DNL_Gen_Int_Medpage_Exclusives_Active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=yRdq%2BAzM0dyCzcoLpkSpzxuAyzgc6wgCDzpFOKSGNpk%3D&reserved=0)
+
+[Are Physicians With MBAs Traitors to Healthcare?
+— Weighing in on the great MD/MBA debate](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fopinion%2Fsecond-opinions%2F103402%3Fxid%3Dnl_mpt_DHE_2023-03-06%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202023-03-06%26utm_term%3DNL_Daily_DHE_dual-gmail-definition&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XZ3svkQH6XMPzght6Sl%2B2yFW3d2cqapFI05VdaIOQpA%3D&reserved=0)
+
+[Leading American medical journal continues to omit Black research,
+reinforcing a legacy of racism in medical knowledge
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fnews%2Fus%2Fleading-american-medical-journal-continues-to-omit-black-research-reinforcing-a-legacy-of-racism-in-medical-knowledge%2Far-AA18jMHr%3Focid%3Dmsedgntp%26cvid%3D323c36c986ed4911a41b81cd90d626e2%26ei%3D78&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=%2BaCRbH9qiNScFosyzGT9h1MWXKSjEiN%2BuRxFRchj7Zg%3D&reserved=0)
+
+[Black Patients Are Less Likely To Receive Dementia Medications Than
+White Patients](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.msn.com%2Fen-us%2Fhealth%2Fmedical%2Fblack-patients-are-less-likely-to-receive-dementia-medications-than-white-patients%2Far-AA18ml2K%3Focid%3Dmsedgntp%26cvid%3Db35c6a0bdbcc4d1abe4deac1da19f093%26ei%3D150&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=QhRciK7xW8awJzCuTzcsJDBhlAo1p4jtMcUA%2BLlgOgU%3D&reserved=0)
+
+[She didn’t need the risky surgery. County doctors talked her into it
+anyway, lawsuit says](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.latimes.com%2Fbusiness%2Fstory%2F2023-03-07%2Fharbor-medical-surgery-medtronic&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=D94w%2BAJ05o97zy7tvTNyfMeIGLhlbNXmcLNhbaRXag4%3D&reserved=0)
+
+[Black patients are diagnosed with, hospitalized for and die of
+pulmonary fibrosis at younger ages than white patients
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fmedicalxpress.com%2Fnews%2F2023-03-black-patients-hospitalized-die-pulmonary.html&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=F%2BJCGmwGKzN%2F6hkIUU9jws6LPA87Q8SUB1u%2FkM4%2FGLY%3D&reserved=0)
+
+[Denied by AI: How Medicare Advantage plans use algorithms to cut off
+care for seniors in need](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.statnews.com%2F2023%2F03%2F13%2Fmedicare-advantage-plans-denial-artificial-intelligence%2F&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=6t3N69TzPIUrp9fuRQp6E0g7gt2fxIF3B7lQIsUUegA%3D&reserved=0)
+
+[Three Texas women are sued for wrongful death after allegedly helping
+friend obtain abortion medication](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.texastribune.org%2F2023%2F03%2F10%2Ftexas-abortion-lawsuit%2F&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=NEhbNz3DfvKDWumST4tvixgUeyMnmCfeiaKVcS8QB1I%3D&reserved=0)
+
+[SIDS Rates Increased in 2020, Especially Among Black Infants
+— Finding deserves more attention since it could be attributable to the
+COVID pandemic, authors say
+by Jennifer Henderson, Enterprise & Investigative Writer, MedPage Today
+March 13, 2023](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fpediatrics%2Fgeneralpediatrics%2F103512%3Fxid%3Dnl_mpt_DHE_2023-03-13%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202023-03-13%26utm_term%3DNL_Daily_DHE_dual-gmail-definition&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=0tX9if6Vk1cEUiIUmkwXMNkdd79DOr6guXn%2BceraZ38%3D&reserved=0)
+
+[Risk of interpersonal violence during and after pregnancy among people
+with schizophrenia: a population-based cohort study](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.cmaj.ca%2Fcontent%2F195%2F9%2FE322&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=izsUfeTsOrHu6rltT%2FyUZ3KXnDILqSsEr2uTYxAch%2F8%3D&reserved=0)
+
+
+[The rate of women dying in childbirth surged by 40%. These deaths are
+preventable.](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnews.yahoo.com%2Frate-women-dying-childbirth-surged-080005627.html&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634598927132%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=qs%2FQYV9TQOnwR%2FdbmMHVN%2BgH%2BKEXp4ArFa2hyTxcaGM%3D&reserved=0)
+
+
+[Black patients modify speech, dress up to reduce medical bias, survey
+shows](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fnews.yahoo.com%2Fblack-patients-modify-speech-dress-163722184.html&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634599083358%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=hiNDQf0R0OqB1YsH3qRFTFydx4xq7dtlqKyYhNwI%2FI8%3D&reserved=0)
+
+
+[Bill Exposes Where Health Data Protections Lag
+— It's not just period tracker apps: patient health data frequently
+vulnerable](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fspecial-reports%2Ffeatures%2F103566%3Fxid%3Dnl_mpt_morningbreak2023-03-17%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMorningBreak_031723%26utm_term%3DNL_Gen_Int_Daily_News_Update_active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634599083358%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=DWLoofNthHnXao3wm9aw5s04S5ZPltD79aHbXs6qB7A%3D&reserved=0)
+
+
+[More Money, Better Standards Needed to Improve Health Cybersecurity,
+Senators Told
+— Small rural hospitals especially at risk, witness says
+](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fpracticemanagement%2Finformationtechnology%2F103564%3Fxid%3Dnl_mpt_morningbreak2023-03-17%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DMorningBreak_031723%26utm_term%3DNL_Gen_Int_Daily_News_Update_active&data=05%7C01%7Cvpknx%40health.missouri.edu%7C04440f9c705b4f9117e808db9d37a704%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638276634599083358%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=lg1leU%2F%2B2ycg3RxvWeajwksvS9EeqRWefFmGTJXDQ8g%3D&reserved=0)
+
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
