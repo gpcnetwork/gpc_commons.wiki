@@ -1,6 +1,6 @@
 Welcome to the public wiki pages of the Greater Plains Collaborative.
 
-The Greater Plains Collaborative (GPC) is a network of 13 leading medical centers in 9 states committed to a shared vision of improving healthcare delivery through ongoing learning, adoption of evidence - based practices, and active research dissemination.
+The Greater Plains Collaborative (GPC) is a network of 14 leading medical centers in 11 states committed to a shared vision of improving healthcare delivery through ongoing learning, adoption of evidence - based practices, and active research dissemination.
 
 Website: https://gpcnetwork.org/
 
