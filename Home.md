@@ -22,6 +22,8 @@ https://github.com/gpcnetwork/gpc_commons/wiki/GPCPhase3-Project-Board
 https://github.com/gpcnetwork/gpc_commons/wiki/GPC-REDCap-Resources
 
 ## GPC Data Sharing Agreement
+[GPC DSA-2023-10-31.docx](https://github.com/gpcnetwork/gpc_commons/files/15404093/GPC.DSA-2023-10-31.docx)
+
 
 ## GPC GROUSE Subsidy Request Process
 https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE-Subsidy-Request-Process
