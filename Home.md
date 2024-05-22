@@ -9,6 +9,9 @@ Website: https://gpcnetwork.org/
 ### Public Wiki Pages
 https://github.com/gpcnetwork/gpc_commons/wiki
 
+### GPC DEV-PM Call Weekly Agenda and Minutes
+https://drive.google.com/drive/folders/1i9E10YKzdHAaGP7In7Qc39bbrXMLx8lA
+
 ### Discussion Board
 https://github.com/gpcnetwork/gpc/discussions
 
