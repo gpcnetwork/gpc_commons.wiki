@@ -26,4 +26,4 @@ https://github.com/gpcnetwork/gpc_commons/wiki/GPC-REDCap-Resources
 
 
 ## GPC GROUSE Subsidy Request Process
-https://github.com/gpcnetwork/grouse-cms/wiki/GROUSE-Subsidy-Request-Process
+https://github.com/gpcnetwork/grouse-cms/wiki/Subsidy-Request-Process
