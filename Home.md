@@ -32,3 +32,4 @@ https://github.com/gpcnetwork/grouse-cms/wiki/Subsidy-Request-Process
 
 ## GPC Research Patient Advisory Council Activities and Payment Model
 https://gpcnetwork.org/patient-resources/
+PAC Activities and Payment.docx
