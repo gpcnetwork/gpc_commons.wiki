@@ -31,5 +31,5 @@ https://github.com/gpcnetwork/gpc_commons/wiki/GPC-REDCap-Resources
 https://github.com/gpcnetwork/grouse-cms/wiki/Subsidy-Request-Process
 
 ## GPC Research Patient Advisory Council Activities and Payment Model
-https://gpcnetwork.org/patient-resources/
+https://gpcnetwork.org/patient-resources
 [PAC Activities and Payment.docx](https://github.com/gpcnetwork/gpc_commons/files/15444342/PAC.Activities.and.Payment.docx)
