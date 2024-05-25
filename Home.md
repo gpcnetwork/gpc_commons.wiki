@@ -24,8 +24,10 @@ https://github.com/gpcnetwork/gpc_commons/wiki/GPCPhase3-Project-Board
 ## GPC REDCap Resources
 https://github.com/gpcnetwork/gpc_commons/wiki/GPC-REDCap-Resources
 
-## GPC Data Sharing Agreement
+## GPC Data Sharing Agreement and External Institutional Collaborator Agreement
 [GPC.DSA-2024-05-22.pdf](https://github.com/gpcnetwork/gpc_commons/files/15404559/GPC.DSA-2024-05-22.pdf)
+[GPC EICA.docx](https://github.com/gpcnetwork/gpc_commons/files/15444920/GPC.EICA.docx)
+
 
 ## GPC GROUSE Subsidy Request Process
 https://github.com/gpcnetwork/grouse-cms/wiki/Subsidy-Request-Process
