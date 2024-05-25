@@ -29,3 +29,6 @@ https://github.com/gpcnetwork/gpc_commons/wiki/GPC-REDCap-Resources
 
 ## GPC GROUSE Subsidy Request Process
 https://github.com/gpcnetwork/grouse-cms/wiki/Subsidy-Request-Process
+
+## GPC Research Patient Advisory Council Activities and Payment Model
+https://gpcnetwork.org/patient-resources/
