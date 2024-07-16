@@ -37,3 +37,6 @@ https://github.com/gpcnetwork/grouse-cms/wiki/Subsidy-Request-Process
 https://gpcnetwork.org/patient-resources
 
 [PAC Activities and Payment.docx](https://github.com/gpcnetwork/gpc_commons/files/15444342/PAC.Activities.and.Payment.docx)
+
+## GPC CRN Publication Tracker
+https://docs.google.com/spreadsheets/d/1DFfc2Lsn508KUjlEy4Wn_1wB9uRC-mXl/edit?usp=drive_link&ouid=106676220524071550429&rtpof=true&sd=true
