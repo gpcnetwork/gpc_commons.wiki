@@ -747,14 +747,27 @@ sooner. Now that's changing.
 
 [Three Tools to Address Health Equity — Data, communication and respect, and private-sector partnerships are key](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.medpagetoday.com%2Fopinion%2Fprescriptionsforabrokensystem%2F108877%3Fxid%3Dnl_mpt_DHE_2024-02-25%26eun%3Dg1570836d0r%26utm_source%3DSailthru%26utm_medium%3Demail%26utm_campaign%3DDaily%2520Headlines%2520Evening%25202024-02-25%26utm_term%3DNL_Daily_DHE_dual-gmail-definition%23&data=05%7C02%7Cvpknx%40health.missouri.edu%7C12c240c024034303b73808dc367ae08a%7Ce3fefdbef7e9401ba51a355e01b05a89%7C0%7C0%7C638445149429526500%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C40000%7C%7C%7C&sdata=97oZMvhQyODEgFp9f8UYO55J8KC3hvfyfSBRW4bqavA%3D&reserved=0)
 
-[]()
+[California Pledges to Halve Maternal Mortality By Late 2026 But how will the state with the lowest maternal mortality rate do it?](https://www.medpagetoday.com/obgyn/pregnancy/112022?mh=cc2e8ec255901cc35ebc6d280572ef94&xid=nl_mpt_DHE_2024-09-18)
 
-[]()
+[Endometriosis Treatment Is Failing Patients. Why Aren't More People Talking About It?](https://www.msn.com/en-us/health/fitness/endometriosis-treatment-is-failing-patients-why-aren-t-more-people-talking-about-it/ar-BB1lwtSo?ocid=msedgntp&pc=W037&cvid=5206771a365449d09d3447447a811c33&ei=345)
 
-[]()
+[Newborns Fed Breast Milk Exclusively in Hospital Had Lower Asthma Risk — It's an important time for developing a successful breastfeeding
+trajectory, researcher says](https://www.medpagetoday.com/meetingcoverage/aap/112186?mh=cc2e8ec255901cc35ebc6d280572ef94&xid=nl_mpt_DHE_2024-09-30)
 
-[]()
+[Prenatal Maternal Distress During Pandemic Tied to Newborn Brain Development — Study highlights the importance of assessing stress, mental health of pregnant women](https://www.medpagetoday.com/neurology/generalneurology/110752?eun=g1570836d0r&xid=nl_mpt_DHE_2024-06-20)
 
-[]()
+[Why Protecting Black Girls on Social Media Should Be a Public Health Priority— This population faces unique challenges due to the intersection of racism and sexism](https://www.medpagetoday.com/opinion/second-opinions/110887?mh=cc2e8ec255901cc35ebc6d280572ef94&xid=nl_mpt_DHE_2024-06-30)
+
+[America Is Trying to Fix Its Maternal Mortality Crisis With Government Programs — Experts say getting maternal mortality under control requires tailoring to communities](https://www.medpagetoday.com/obgyn/pregnancy/111805?xid=nl_mpt_DHE_2024-09-05&mh=cc2e8ec255901cc35ebc6d280572ef94&utm_source=Sailthru&utm_medium=email&utm_campaign=Daily%20Headlines%20Evening%202024-09-05&utm_term=NL_Daily_DHE_dual-gmail-definition)
+
+[Women With HCC Less Likely to Receive Liver Transplant, More Likely to Die Than Men — This difference is mostly explained by their smaller stature, researchers say](https://www.medpagetoday.com/gastroenterology/generalhepatology/111822?xid=nl_mpt_DHE_2024-09-05&mh=cc2e8ec255901cc35ebc6d280572ef94&utm_source=Sailthru&utm_medium=email&utm_campaign=Daily%20Headlines%20Evening%202024-09-05&utm_term=NL_Daily_DHE_dual-gmail-definition)
+
+[I'm Embarrassed to Admit I Have No Idea How to Care for Patients With Disabilities](https://www.medpagetoday.com/opinion/second-opinions/111815)
+
+[The Invisible Epidemic of Childhood Food Insecurity](https://www.medpagetoday.com/opinion/second-opinions/111893)
+
+[The Truth About America’s Most Common Surgery](https://www.msn.com/en-us/news/us/the-truth-about-america-s-most-common-surgery/ar-BB1oswwB?ocid=msedgntp&pc=W037&cvid=3ffaa42f5d59400fa564febe6dba5bd6&ei=60)
+
+[Our Patients With Disabilities Face Unique Environmental Risks — Ambitious action against climate change is necessary to protect us all](https://www.medpagetoday.com/opinion/climate-checkup/111939?mh=cc2e8ec255901cc35ebc6d280572ef94&xid=nl_mpt_DHE_2024-09-15)
 
 []()
