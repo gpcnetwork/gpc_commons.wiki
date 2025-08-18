@@ -9,8 +9,14 @@ Website: https://gpcnetwork.org/
 ### Public Wiki Pages
 https://github.com/gpcnetwork/gpc_commons/wiki
 
+### GPC Google Drive
+https://drive.google.com/drive/my-drive
+
 ### GPC DEV-PM Call Weekly Agenda and Minutes
 https://drive.google.com/drive/folders/1i9E10YKzdHAaGP7In7Qc39bbrXMLx8lA
+
+### GPC PMO Weekly Agenda and Minutes
+https://drive.google.com/drive/folders/1gxkPOcMMau-0BFGX_MinChhZtVvwBajD
 
 ### Discussion Board
 https://github.com/gpcnetwork/gpc/discussions
