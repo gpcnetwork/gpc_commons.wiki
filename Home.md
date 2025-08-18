@@ -24,6 +24,9 @@ https://github.com/gpcnetwork/gpc/discussions
 ### General Issue Submission
 https://github.com/gpcnetwork/gpc/issues
 
+### GPC Phase 4 Project Management Board
+https://github.com/orgs/gpcnetwork/projects/8/views/1
+
 ### GPC Phase 3 Project Management Board
 https://github.com/gpcnetwork/gpc_commons/wiki/GPCPhase3-Project-Board
 
